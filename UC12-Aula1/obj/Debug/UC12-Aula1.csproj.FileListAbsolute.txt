@@ -1,0 +1,10 @@
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\bin\Debug\UC12-Aula1.exe.config
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\bin\Debug\UC12-Aula1.exe
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\bin\Debug\UC12-Aula1.pdb
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\obj\Debug\UC12-Aula1.csproj.AssemblyReference.cache
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\obj\Debug\UC12_Aula1.Form1.resources
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\obj\Debug\UC12_Aula1.Properties.Resources.resources
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\obj\Debug\UC12-Aula1.csproj.GenerateResource.cache
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\obj\Debug\UC12-Aula1.csproj.CoreCompileInputs.cache
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\obj\Debug\UC12-Aula1.exe
+C:\Users\mateus.mbhespana\source\repos\UC12-Aula1\UC12-Aula1\obj\Debug\UC12-Aula1.pdb
